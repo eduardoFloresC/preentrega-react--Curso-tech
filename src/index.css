@@ -1,0 +1,104 @@
+/* ===== NAVBAR ===== */
+
+nav {
+    background-color: rgb(230, 19, 82);
+    padding: 1rem 2rem;
+    box-shadow: 0px 0px 2px 1px black;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: rgba(12, 36, 247, 0.2);
+    transform: translateY(-2px);
+}
+
+
+/* ===== Productos  ===== */
+
+#lista-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+
+#lista-productos li {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #f9f9f9;
+    padding: 1rem;
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.1);
+}
+
+footer {
+    background-color: lightgrey;
+    text-align: center;
+}
+
+main {
+    width: 70%;
+    padding-left: 15%;
+}
+
+.hero {
+    width: 40%;
+    height: auto;
+    clip-path: inset(30% 0 0 0);
+    /* top right bottom left */
+    margin-top: -15%;
+}
+
+.fondo-hero {
+    background-image: url('https://images.pexels.com/photos/16321207/pexels-photo-16321207.jpeg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    /* Efecto parallax opcional */
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+
+/* Capa para suavizar */
+
+.fondo-hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(255, 255, 255, 0.8);
+    /* Blanco semitransparente */
+    /* O para oscurecer: background: rgba(0, 0, 0, 0.3); */
+    z-index: 0;
+}
+
+.contenedor-centrado {
+    text-align: center;
+    font-family: 'Tu-Fuente', sans-serif;
+    position: relative;
+    z-index: 1;
+    /* Contenido por encima del fondo */
+}
